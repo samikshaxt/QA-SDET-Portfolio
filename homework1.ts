@@ -1,0 +1,12 @@
+export {};
+const baseURL: string = "https://www.saucedemo.com";
+let passedTests: number = 0;
+const isHeadless: boolean = true;
+const testUsers: string[] = ["standard_user", "locked_out_user", "problem_user"];
+passedTests = 5;
+console.log(passedTests);
+console.log(isHeadless); 
+console.log(testUsers);
+console.log(testUsers[1]);
+console.log(testUsers.length);
+console.log(`Running ${testUsers.length} tests on ${baseURL}.`);
